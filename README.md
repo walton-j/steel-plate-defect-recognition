@@ -80,3 +80,4 @@ Buscema, M., Terzi, S., and Tastle, W. (2010). *Steel Plates Faults*. UCI Machin
 Joseph A. Walton, Missouri University of Science and Technology.
 
 Generative AI assisted with drafting and editing the accompanying report and with documentation and code cleanup for this repository.
+# steel-plate-defect-recognition
